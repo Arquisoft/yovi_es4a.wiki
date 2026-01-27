@@ -1,1 +1,18 @@
-Esta es la página de actas del grupo.
+# Acta 1 - 27/01/2025
+
+## Participantes 
+- Andrea Ivanov García [uo294530@uniovi.es]
+- Marcelo Díez Domínguez [uo293820@uniovi.es]
+- Eloy Rubio Suárez [uo298184@uniovi.es]
+- Mario Amandi San Martín [uo302457@uniovi.es]
+
+## Tareas 
+- Analizar las partes del código proporcionado como esqueleto de la aplicación
+	- Entender el funcionamiento de las coordenadas del tablero. 
+	- Entender el lenguaje de programación usado (Rust).
+	- Entender el gestor de contenedores (Docker).
+	- Entender React + Vite.
+- Añadir contributors al readme.
+
+## Decisiones
+- Se contactó con el miembro ausente en el laboratorio (Alberto Ramírez Farfán, [uo292418@uniovi.es]). Comunicó que no iba a participar en el proyecto.
