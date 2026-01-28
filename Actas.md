@@ -31,3 +31,4 @@ Reunión realizada de manera no presencial a través de chat escrito en el que s
 - Tomar decisión sobre la base de datos que se usará en el proyecto
 ## Decisiones 
 - Se decidió comenzar a implementar cuanto antes posible una estrategia simple basada en puntos (Estilo "greedy" o "reinforcement", salvando las distancias) para probar funcionamiento y familiarizarnos con el entorno de desarrollo.
+- Buscar información sobre que base de datos se adapta más a las necesidades del proyecto 
