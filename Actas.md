@@ -17,7 +17,7 @@
 ## Decisiones
 - Se contactó con el miembro ausente en el laboratorio (Alberto Ramírez Farfán, [uo292418@uniovi.es]). Comunicó que no iba a participar en el proyecto.
 
-# Acta 2 - 27/01/2025
+# Acta 2 - 29/01/2025
 
 ## Participantes 
 - Andrea Ivanov García [uo294530@uniovi.es]
