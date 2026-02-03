@@ -12,8 +12,8 @@ Aquí encontrarás un registro del avance de las reuniones, tareas repartidas y 
 | Infraestructura | Docker            |
 
 ### Miembros del proyecto
-Marcelo Díez Domínguez.
-Mario Amandi San Martín
-Eloy Rubio Suárez
-Andrea Ivanov García
+- Marcelo Díez Domínguez
+- Mario Amandi San Martín
+- Eloy Rubio Suárez
+- Andrea Ivanov García
 
