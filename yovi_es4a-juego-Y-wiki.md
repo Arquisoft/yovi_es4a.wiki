@@ -1,1 +1,0 @@
-Aplicación web del juego "Y" implementada en Rust, lanzada gráficamente en React y contenida en Docker.
