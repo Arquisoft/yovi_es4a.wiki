@@ -31,7 +31,7 @@ A continuación se encuentran las diferentes Actas correspondientes a las reunio
 
 A continuación se encuentran las diferentes Decisiones tomadas durante el desarrollo de Juego Y - YOVI.
 
-El esquema de decisiones sigue un esquema de código donde empiezan por "DA" (Decisiones Drquitectónicas) seguido de la inicial del campo al que afecta.
+El esquema de decisiones sigue un esquema de código donde empiezan por "DA" (Decisiones Arquitectónicas) seguido de la inicial del campo al que afecta.
 
 ### Leyenda
 | Siglas          | Significado        |
