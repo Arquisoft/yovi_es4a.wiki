@@ -1,1 +1,0 @@
-Registro decisiones sobre el proyecto
