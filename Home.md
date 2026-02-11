@@ -17,3 +17,16 @@ Aquí encontrarás un registro del avance de las reuniones, tareas repartidas y 
 - Eloy Rubio Suárez
 - Andrea Ivanov García
 
+
+# Actas
+
+A continuación se encuentran las diferentes Actas correspondientes a las reuniones del equipo:
+- [Acta 1](https://github.com/Arquisoft/yovi_es4a/wiki/Acta-01-%E2%80%90-27.01.2026)
+- [Acta 2](https://github.com/Arquisoft/yovi_es4a/wiki/Acta-02-%E2%80%90-29.01.2026)
+- [Acta 3](https://github.com/Arquisoft/yovi_es4a/wiki/Acta-03-%E2%80%90-03.02.2026)
+- [Acta 4](https://github.com/Arquisoft/yovi_es4a/wiki/Acta-04-%E2%80%90-10.02.2026)
+
+
+# Decisiones
+
+A continuación se encuentran las diferentes Decisiones tomadas durante el desarrollo de Juego Y - YOVI:
