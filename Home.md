@@ -31,8 +31,12 @@ A continuación se encuentran las diferentes Actas correspondientes a las reunio
 
 A continuación se encuentran las diferentes Decisiones tomadas durante el desarrollo de Juego Y - YOVI.
 
-El esquema de decisiones sigue un esquema de código donde empiezan por "DA" (Decisiones Drquitectónicas) seguido de la inicial del campo al que afecta:
-- DAB - Base de Datos
+El esquema de decisiones sigue un esquema de código donde empiezan por "DA" (Decisiones Drquitectónicas) seguido de la inicial del campo al que afecta.
+
+### Leyenda
+| Siglas          | Significado        |
+| --------------- |:------------------:|
+| DAB             | Base de Datos      |
 
 ### Base de Datos
 - [DAB - 01](https://github.com/Arquisoft/yovi_es4a/wiki#:~:text=Acta%2004%20%E2%80%90%2010.02.2026-,DAB%20%E2%80%90%2001,-Add%20a%20custom)
