@@ -5,7 +5,7 @@ Se ha decidido usar la herramienta PlantUML para crear los diagramas de la docum
 Otros editores de diagramas (draw.io)
 
 # Estado
-Aceptada
+Reemplazada ([DAH - 02](https://github.com/Arquisoft/yovi_es4a/wiki/DAH-%E2%80%90-02))
 
 ***
 
