@@ -45,11 +45,12 @@ El esquema de decisiones sigue un esquema de código donde empiezan por "DA" (De
 | DAI             | Interfaz de Usuario     |
 
 ### 🗄️ Base de Datos
-- [DAB - 01](https://github.com/Arquisoft/yovi_es4a/wiki#:~:text=Acta%2004%20%E2%80%90%2010.02.2026-,DAB%20%E2%80%90%2001,-Add%20a%20custom)
+- Decisión sobre base de datos ✅ [DAB - 01](https://github.com/Arquisoft/yovi_es4a/wiki/DAB-%E2%80%90-01)
 
 ### 🖌️ Herramienta de Diseño
-- [DAH - 01](https://github.com/Arquisoft/yovi_es4a/wiki/DAH-%E2%80%90-01)
-- [DAH - 02](https://github.com/Arquisoft/yovi_es4a/wiki/DAH-%E2%80%90-02)
+- Decisión sobre herramientas para diagramas ❌  [DAH - 01](https://github.com/Arquisoft/yovi_es4a/wiki/DAH-%E2%80%90-01)
+- Decisión sobre herramientas para diagramas ✅ [DAH - 02](https://github.com/Arquisoft/yovi_es4a/wiki/DAH-%E2%80%90-02)
 
 ### 🖼️ Interfaz de Usuario
-- [DAI - 01](https://github.com/Arquisoft/yovi_es4a/wiki/DAI-%E2%80%90-01)
+- Decisión sobre framework para IU ✅ [DAI - 01](https://github.com/Arquisoft/yovi_es4a/wiki/DAI-%E2%80%90-01)
+- Decisión estructura de la Interfaz ✅ [DAI - 02](https://github.com/Arquisoft/yovi_es4a/wiki/DAI-%E2%80%90-02)
