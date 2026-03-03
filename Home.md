@@ -11,14 +11,16 @@ Aquí encontrarás un registro del avance de las reuniones, tareas repartidas y 
 | Base de datos   | MongoDB           |
 | Infraestructura | Docker            |
 
-### Miembros del proyecto
-- Marcelo Díez Domínguez
-- Mario Amandi San Martín
-- Eloy Rubio Suárez
-- Andrea Ivanov García
+## 👥 Miembros del proyecto
+| Nombres                          | Perfil GitHub                              |
+  |------------------------------------|----------------------------------------------|
+  | Marcelo Díez Domínguez       | <a href="https://github.com/marceloodiezz"><img src="https://img.shields.io/badge/Marcelo Díez Domínguez-yellow"></a>   |
+  | Mario Amandi San Martín      | <a href="https://github.com/uo302457"><img src="https://img.shields.io/badge/Mario Amandi San Martín-green"></a> |
+  | Eloy Rubio Suárez            | <a href="https://github.com/EloyRsua"><img src="https://img.shields.io/badge/Eloy Rubio Suárez-orange"></a> |
+  | Andrea Ivanov García         | <a href="https://github.com/andrea-ivanov"><img src="https://img.shields.io/badge/Andrea Ivanov García-0589FF"></a> |
 
 
-# Actas
+## 📄 Actas
 
 A continuación se encuentran las diferentes Actas correspondientes a las reuniones del equipo:
 - [Acta 01 - 27.01.2026](https://github.com/Arquisoft/yovi_es4a/wiki/Acta-01-%E2%80%90-27.01.2026)
@@ -31,7 +33,7 @@ A continuación se encuentran las diferentes Actas correspondientes a las reunio
 - [Acta 08 - 03.03.2026](https://github.com/Arquisoft/yovi_es4a/wiki/Acta-08-%E2%80%90-03.03.2026)
 
 
-# Decisiones
+## 🗳️ Decisiones
 
 A continuación se encuentran las diferentes Decisiones tomadas durante el desarrollo de Juego Y - YOVI.
 
