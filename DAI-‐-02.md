@@ -1,4 +1,4 @@
-# Decisión estructura de la Interfaz
+# Decisión sobre la Estructura de la Interfaz
 - La aplicación web es una SPA (React) con varias pantallas diferenciadas (p.ej., bienvenida, home, partida HvB). Cada pantalla tiene:
   - lógica de navegación (router),
   - llamadas a API,
