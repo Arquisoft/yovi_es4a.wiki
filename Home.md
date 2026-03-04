@@ -50,12 +50,12 @@ El esquema de decisiones sigue un esquema de código donde empiezan por "DA" (De
 ### 🗄️ Base de Datos
 - Decisión sobre base de datos ✅ [DAB - 01](https://github.com/Arquisoft/yovi_es4a/wiki/DAB-%E2%80%90-01)
 
+### 🌍 Despliegue
+- Decisión sobre dominio de la aplicación ✅ [DAD - 01](https://github.com/Arquisoft/yovi_es4a/wiki/DAD-%E2%80%90-01) 
+
 ### 🖌️ Herramienta de Diseño
 - Decisión sobre herramientas para diagramas ❌  [DAH - 01](https://github.com/Arquisoft/yovi_es4a/wiki/DAH-%E2%80%90-01)
 - Decisión sobre herramientas para diagramas ✅ [DAH - 02](https://github.com/Arquisoft/yovi_es4a/wiki/DAH-%E2%80%90-02)
-
-### 🌍 Despliegue
-- Decisisón sobre dominio de la aplicación ✅ [DAD - 01](https://github.com/Arquisoft/yovi_es4a/wiki/DAD-%E2%80%90-01) 
 
 ### 🖼️ Interfaz de Usuario
 - Decisión sobre framework para IU ✅ [DAI - 01](https://github.com/Arquisoft/yovi_es4a/wiki/DAI-%E2%80%90-01)
