@@ -58,3 +58,5 @@ El esquema de decisiones sigue un esquema de código donde empiezan por "DA" (De
 - Decisión sobre framework para IU ✅ [DAI - 01](https://github.com/Arquisoft/yovi_es4a/wiki/DAI-%E2%80%90-01)
 - Decisión sobre la Estructura de la Interfaz ✅ [DAI - 02](https://github.com/Arquisoft/yovi_es4a/wiki/DAI-%E2%80%90-02)
 - Decisión sobre la Paleta de colores de la Interfaz ✅ [DAI - 03](https://github.com/Arquisoft/yovi_es4a/wiki/DAI-%E2%80%90-03)
+### 🌍 Despliegue
+- Decsisón sobre dominio de la aplicación ✅ [DAD - 01](https://github.com/Arquisoft/yovi_es4a/wiki/DAD-%E2%80%90-01) 
