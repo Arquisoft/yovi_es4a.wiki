@@ -39,3 +39,10 @@ Aceptada
   - Mayor número de ficheros y necesidad de navegación entre ellos.
   - Se necesita una convención clara (estructura de carpetas, naming, dónde va la lógica de API, etc.).
   - Puede aparecer duplicación si no se extraen componentes comunes a tiempo (mitigación: refactor hacia componentes o “feature slices” si crece).
+
+***
+
+## Wireframe
+Se ha creado un wireframe para utilizar como base del diseño de vistas de la aplicación:
+![wireframe](https://github.com/user-attachments/assets/3854f86a-6f67-4fcb-8836-dde9b0fc3828)
+
