@@ -45,6 +45,7 @@ El esquema de decisiones sigue un esquema de código donde empiezan por "DA" (De
 | DAB             | Base de Datos           |
 | DAH             | Herramienta de Diseño   |
 | DAI             | Interfaz de Usuario     |
+| DAD             | Despliegue              |
 
 ### 🗄️ Base de Datos
 - Decisión sobre base de datos ✅ [DAB - 01](https://github.com/Arquisoft/yovi_es4a/wiki/DAB-%E2%80%90-01)
