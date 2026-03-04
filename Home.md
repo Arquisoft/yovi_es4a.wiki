@@ -43,9 +43,9 @@ El esquema de decisiones sigue un esquema de código donde empiezan por "DA" (De
 | Siglas          | Significado             |
 | --------------- |:-----------------------:|
 | DAB             | Base de Datos           |
+| DAD             | Despliegue              |
 | DAH             | Herramienta de Diseño   |
 | DAI             | Interfaz de Usuario     |
-| DAD             | Despliegue              |
 
 ### 🗄️ Base de Datos
 - Decisión sobre base de datos ✅ [DAB - 01](https://github.com/Arquisoft/yovi_es4a/wiki/DAB-%E2%80%90-01)
@@ -54,9 +54,10 @@ El esquema de decisiones sigue un esquema de código donde empiezan por "DA" (De
 - Decisión sobre herramientas para diagramas ❌  [DAH - 01](https://github.com/Arquisoft/yovi_es4a/wiki/DAH-%E2%80%90-01)
 - Decisión sobre herramientas para diagramas ✅ [DAH - 02](https://github.com/Arquisoft/yovi_es4a/wiki/DAH-%E2%80%90-02)
 
+### 🌍 Despliegue
+- Decisisón sobre dominio de la aplicación ✅ [DAD - 01](https://github.com/Arquisoft/yovi_es4a/wiki/DAD-%E2%80%90-01) 
+
 ### 🖼️ Interfaz de Usuario
 - Decisión sobre framework para IU ✅ [DAI - 01](https://github.com/Arquisoft/yovi_es4a/wiki/DAI-%E2%80%90-01)
 - Decisión sobre la Estructura de la Interfaz ✅ [DAI - 02](https://github.com/Arquisoft/yovi_es4a/wiki/DAI-%E2%80%90-02)
 - Decisión sobre la Paleta de colores de la Interfaz ✅ [DAI - 03](https://github.com/Arquisoft/yovi_es4a/wiki/DAI-%E2%80%90-03)
-### 🌍 Despliegue
-- Decsisón sobre dominio de la aplicación ✅ [DAD - 01](https://github.com/Arquisoft/yovi_es4a/wiki/DAD-%E2%80%90-01) 
