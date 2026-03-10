@@ -31,6 +31,7 @@ A continuación se encuentran las diferentes Actas correspondientes a las reunio
 - [Acta 06 - 17.02.2026](https://github.com/Arquisoft/yovi_es4a/wiki/Acta-06-%E2%80%90-17.02.2026)
 - [Acta 07 - 24.02.2026](https://github.com/Arquisoft/yovi_es4a/wiki/Acta-07-%E2%80%90-24.02.2026)
 - [Acta 08 - 03.03.2026](https://github.com/Arquisoft/yovi_es4a/wiki/Acta-08-%E2%80%90-03.03.2026)
+- [Acta 09 - 10.03.2026](https://github.com/Arquisoft/yovi_es4a/wiki/Acta-09-%E2%80%90-10.03.2026)
 
 
 ## 🗳️ Decisiones
